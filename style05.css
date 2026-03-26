@@ -1,0 +1,15 @@
+/* Estilo do card */
+
+.card{
+    background-color: #e6f2ff; /* fundo claro */
+    padding: 20px; /* espaço interno */
+    margin: 30px; /* espaço externo */
+    border: 2px solid black; /* borda */
+    width: 300px;
+}
+
+/* título centralizado */
+
+.card h2{
+    text-align: center;
+}

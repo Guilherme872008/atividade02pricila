@@ -1,0 +1,44 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #004d98;
+}
+
+/* HEADER */
+header{
+    background-color: #004d98;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* NAV */
+nav{
+    background-color: #ee1313;
+    padding: 10px;
+}
+
+/* MAIN */
+main{
+    margin: 20px;
+}
+
+/* SECTION */
+section{
+    border: 2px solid #333;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+/* ASIDE */
+aside{
+    background-color: #cf0f0f;
+    padding: 15px;
+}
+
+/* FOOTER */
+footer{
+    background-color: #333;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
